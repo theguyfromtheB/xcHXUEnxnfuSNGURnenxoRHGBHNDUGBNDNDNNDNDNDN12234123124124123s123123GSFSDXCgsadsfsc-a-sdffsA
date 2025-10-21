@@ -1,0 +1,9 @@
+[
+  {
+    "token": "put_a_strong_secret_here_change_this",
+    "command": "execute_script",
+    "params": {
+      "script": "print('Hi')"
+    }
+  }
+]
